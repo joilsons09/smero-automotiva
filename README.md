@@ -1,0 +1,1 @@
+# smero-automotiva
